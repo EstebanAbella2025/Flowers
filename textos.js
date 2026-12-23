@@ -21,7 +21,7 @@ window.TEXTOS = {
     "> Encontrado: [Mi mente cuando pienso en tí]",
     "> Cargando...",
     "> Generando imagen...",
-    "> Un regalo que no se puede marchitar",
+    "> Brotando desde el corazón...",
     "..."
   ],
 
